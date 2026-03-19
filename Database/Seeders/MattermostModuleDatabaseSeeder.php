@@ -1,11 +1,11 @@
 <?php
 
-namespace Modules\Discord\Database\Seeders;
+namespace Modules\Mattermost\Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Database\Eloquent\Model;
 
-class DiscordModuleDatabaseSeeder extends Seeder
+class MattermostModuleDatabaseSeeder extends Seeder
 {
     /**
      * Run the database seeds.

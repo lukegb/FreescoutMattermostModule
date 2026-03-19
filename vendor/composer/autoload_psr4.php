@@ -8,5 +8,5 @@ $baseDir = dirname($vendorDir);
 return array(
     'Wikimedia\\Composer\\Merge\\V2\\' => array($vendorDir . '/wikimedia/composer-merge-plugin/src'),
     'Nwidart\\Modules\\' => array($vendorDir . '/nwidart/laravel-modules/src'),
-    'Modules\\Discord\\' => array($baseDir . '/'),
+    'Modules\\Mattermost\\' => array($baseDir . '/'),
 );

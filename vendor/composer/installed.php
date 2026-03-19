@@ -1,19 +1,19 @@
 <?php return array(
     'root' => array(
-        'name' => 'freescout-helpdesk/discord',
+        'name' => 'freescout-helpdesk/mattermost',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '42be49a8b40af04f2722d71d4426b5a734592a1a',
+        'reference' => '47995eba625e1f7f083bcb76ce670bbba151ad1d',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
         'dev' => true,
     ),
     'versions' => array(
-        'freescout-helpdesk/discord' => array(
+        'freescout-helpdesk/mattermost' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '42be49a8b40af04f2722d71d4426b5a734592a1a',
+            'reference' => '47995eba625e1f7f083bcb76ce670bbba151ad1d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -26,9 +26,9 @@
             ),
         ),
         'nwidart/laravel-modules' => array(
-            'pretty_version' => 'v11.1.8',
-            'version' => '11.1.8.0',
-            'reference' => '932b861856c5b3f31ac6591db6930488bf1215a5',
+            'pretty_version' => 'v11.1.10',
+            'version' => '11.1.10.0',
+            'reference' => '6a987af3103bcf2dc31ebd18a68373bc8c7a99f7',
             'type' => 'library',
             'install_path' => __DIR__ . '/../nwidart/laravel-modules',
             'aliases' => array(),

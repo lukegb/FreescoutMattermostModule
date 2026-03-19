@@ -1,7 +1,7 @@
 <?php
 
-Route::group(['middleware' => 'web', 'prefix' => \Helper::getSubdirectory(), 'namespace' => 'Modules\Discord\Http\Controllers'], function()
+Route::group(['middleware' => 'web', 'prefix' => \Helper::getSubdirectory(), 'namespace' => 'Modules\Mattermost\Http\Controllers'], function()
 {
-    Route::get('/mailbox/discord-settings/{mailbox_id}', ['uses' => 'DiscordModuleController@settings', 'middleware' => ['auth', 'roles'], 'roles' => ['admin']])->name('discord.settings');
-    Route::post('/mailbox/discord-settings/{mailbox_id}', ['uses' => 'DiscordModuleController@saveSettings', 'middleware' => ['auth', 'roles'], 'roles' => ['admin']]);
+    Route::get('/mailbox/mattermost-settings/{mailbox_id}', ['uses' => 'MattermostModuleController@settings', 'middleware' => ['auth', 'roles'], 'roles' => ['admin']])->name('mattermost.settings');
+    Route::post('/mailbox/mattermost-settings/{mailbox_id}', ['uses' => 'MattermostModuleController@saveSettings', 'middleware' => ['auth', 'roles'], 'roles' => ['admin']])->name('mattermost.settings');
 });

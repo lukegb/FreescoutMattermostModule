@@ -1,14 +1,14 @@
 {
-    "name": "Discord Notifications",
-    "alias": "discord",
-    "description": "Module that sends conversation notifications to a Discord channel",
+    "name": "Mattermost Notifications",
+    "alias": "mattermost",
+    "description": "Module that sends conversation notifications to a Mattermost channel",
     "version": "1.0.0",
     "keywords": [],
-    "img": "/modules/discord/img/discord-module-256x256.jpg",
+    "img": "/modules/mattermost/img/mattermost-module.png",
     "active": 1,
     "order": 0,
     "providers": [
-        "Modules\\Discord\\Providers\\DiscordModuleServiceProvider"
+        "Modules\\Mattermost\\Providers\\MattermostModuleServiceProvider"
     ],
     "aliases": {},
     "files": [

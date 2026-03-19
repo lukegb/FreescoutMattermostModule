@@ -1,5 +1,5 @@
 <?php
 
 return [
-    'name' => 'Discord'
+    'name' => 'Mattermost',
 ];

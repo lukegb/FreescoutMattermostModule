@@ -1,16 +1,20 @@
 {
-    "name": "freescout-helpdesk/discord",
+    "name": "freescout-helpdesk/mattermost",
     "description": "",
     "authors": [
         {
             "name": "Derzsi Daniel",
             "email": "daniel@tohka.us"
+        },
+        {
+            "name": "Luke Granger-Brown",
+            "email": "freescout@lukegb.com"
         }
     ],
     "extra": {
         "laravel": {
             "providers": [
-                "Modules\\Discord\\Providers\\DiscordModuleServiceProvider"
+                "Modules\\Mattermost\\Providers\\MattermostModuleServiceProvider"
             ],
             "aliases": {}
         }
@@ -23,7 +27,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Modules\\Discord\\": ""
+            "Modules\\Mattermost\\": ""
         }
     },
     "config": {

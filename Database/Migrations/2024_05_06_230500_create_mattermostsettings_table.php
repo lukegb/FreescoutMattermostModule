@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Schema;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Migrations\Migration;
 
-class CreateDiscordsettingsTable extends Migration
+class CreateMattermostsettingsTable extends Migration
 {
     /**
      * Run the migrations.
@@ -13,10 +13,12 @@ class CreateDiscordsettingsTable extends Migration
      */
     public function up()
     {
-        Schema::create('discord', function (Blueprint $table) {
+        Schema::create('mattermost', function (Blueprint $table) {
             $table->integer('mailbox_id');
             $table->boolean('enabled');
             $table->string('webhook_url');
+	    $table->string('channel');
+            $table->boolean('include_body');
         });
     }
 
@@ -27,6 +29,6 @@ class CreateDiscordsettingsTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('discord');
+        Schema::dropIfExists('mattermost');
     }
 }

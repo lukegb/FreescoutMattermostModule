@@ -11,30 +11,30 @@ class ComposerStaticInit6aa526200bedddcd20c789547740522c
     );
 
     public static $prefixLengthsPsr4 = array (
-        'W' => 
+        'W' =>
         array (
             'Wikimedia\\Composer\\Merge\\V2\\' => 28,
         ),
-        'N' => 
+        'N' =>
         array (
             'Nwidart\\Modules\\' => 16,
         ),
-        'M' => 
+        'M' =>
         array (
-            'Modules\\Discord\\' => 16,
+            'Modules\\Mattermost\\' => 19,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Wikimedia\\Composer\\Merge\\V2\\' => 
+        'Wikimedia\\Composer\\Merge\\V2\\' =>
         array (
             0 => __DIR__ . '/..' . '/wikimedia/composer-merge-plugin/src',
         ),
-        'Nwidart\\Modules\\' => 
+        'Nwidart\\Modules\\' =>
         array (
             0 => __DIR__ . '/..' . '/nwidart/laravel-modules/src',
         ),
-        'Modules\\Discord\\' => 
+        'Modules\\Mattermost\\' =>
         array (
             0 => __DIR__ . '/../..' . '/',
         ),

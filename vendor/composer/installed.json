@@ -2,17 +2,17 @@
         "packages": [
                 {
                         "name": "nwidart/laravel-modules",
-                        "version": "v11.1.8",
-                        "version_normalized": "11.1.8.0",
+                        "version": "v11.1.10",
+                        "version_normalized": "11.1.10.0",
                         "source": {
                                 "type": "git",
                                 "url": "https://github.com/nWidart/laravel-modules.git",
-                                "reference": "932b861856c5b3f31ac6591db6930488bf1215a5"
+                                "reference": "6a987af3103bcf2dc31ebd18a68373bc8c7a99f7"
                         },
                         "dist": {
                                 "type": "zip",
-                                "url": "https://api.github.com/repos/nWidart/laravel-modules/zipball/932b861856c5b3f31ac6591db6930488bf1215a5",
-                                "reference": "932b861856c5b3f31ac6591db6930488bf1215a5",
+                                "url": "https://api.github.com/repos/nWidart/laravel-modules/zipball/6a987af3103bcf2dc31ebd18a68373bc8c7a99f7",
+                                "reference": "6a987af3103bcf2dc31ebd18a68373bc8c7a99f7",
                                 "shasum": ""
                         },
                         "require": {
@@ -32,7 +32,7 @@
                                 "phpunit/phpunit": "^11.0",
                                 "spatie/phpunit-snapshot-assertions": "^5.0"
                         },
-                        "time": "2024-12-23T20:41:44+00:00",
+                        "time": "2025-02-18T09:58:04+00:00",
                         "type": "library",
                         "extra": {
                                 "laravel": {
@@ -78,7 +78,7 @@
                         ],
                         "support": {
                                 "issues": "https://github.com/nWidart/laravel-modules/issues",
-                                "source": "https://github.com/nWidart/laravel-modules/tree/v11.1.8"
+                                "source": "https://github.com/nWidart/laravel-modules/tree/v11.1.10"
                         },
                         "funding": [
                                 {
